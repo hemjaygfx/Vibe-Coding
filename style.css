@@ -1,0 +1,164 @@
+/* ============================================
+   GLOBAL STYLES
+   ============================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ============================================
+   BODY & BACKGROUND
+   ============================================ */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* Gradient background: dark navy to dark blue */
+  background: linear-gradient(135deg, #0f172a 0%, #1a1a2e 50%, #16213e 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ============================================
+ HERO SECTION LAYOUT
+   ============================================ */
+.hero-section {
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+}
+
+/* ============================================
+   ALIAS/NICKNAME STYLING
+   ============================================ */
+.alias {
+  font-size: clamp(14px, 4vw, 18px); /* Responsive font sizing */
+  color: #d4af37; /* Gold accent color */
+  letter-spacing: 2px; /* Increased spacing for emphasis */
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* ============================================
+   MAIN HEADING STYLES
+   ============================================ */
+.heading {
+  font-size: clamp(36px, 10vw, 72px); /* Responsive scaling */
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  position: relative;
+  padding-bottom: 25px;
+}
+
+/* Decorative underline beneath heading using ::after pseudo-element */
+.heading::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: #d4af37; /* Gold accent line */
+  border-radius: 2px;
+}
+
+/* Gold highlight for name (Abdulmajeed) */
+.heading .highlight {
+  color: #d4af37;
+}
+
+/* ============================================
+   SUBTITLE STYLING (Typing Animation Text)
+   ============================================ */
+.subtitle {
+  font-size: clamp(16px, 3vw, 24px);
+  color: #d4af37; /* Gold color to match design */
+  min-height: 60px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+}
+
+/* ============================================
+   DESCRIPTION PARAGRAPH STYLING
+   ============================================ */
+.description {
+  font-size: clamp(14px, 2.5vw, 18px);
+  color: #a0a0a0; /* Lighter gray for secondary text */
+  margin-bottom: 40px;
+  line-height: 1.8;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ============================================
+   TYPING CURSOR ANIMATION
+   ============================================ */
+.typing-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  background-color: #d4af37;
+  margin-left: 3px;
+  animation: blink 0.7s infinite; /* Blink continuously */
+}
+
+/* Blinking cursor animation keyframes */
+@keyframes blink {
+  0%, 49% {
+    opacity: 1; /* Visible */
+  }
+  50%, 100% {
+    opacity: 0; /* Hidden */
+  }
+}
+
+/* ============================================
+   CALL-TO-ACTION BUTTON
+   ============================================ */
+.cta-button {
+  display: inline-block;
+  padding: 16px 48px;
+  background: #ffc107; /* Solid gold color */
+  color: #0f172a; /* Dark text on gold */
+  text-decoration: none;
+  font-size: clamp(14px, 2vw, 18px);
+  font-weight: 700;
+  letter-spacing: 1px;
+  border: none;
+  border-radius: 4px;
+  transition: all 0.3s ease; /* Smooth transitions on hover */
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+/* Button hover state - darker gold with lift effect */
+.cta-button:hover {
+  background: #d4af37; /* Darker gold on hover */
+  transform: translateY(-2px); /* Lift button up */
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4); /* Glowing shadow */
+}
+
+/* ============================================
+   RESPONSIVE DESIGN (Mobile & Tablet)
+   ============================================ */
+@media (max-width: 640px) {
+  .hero-section {
+    padding: 20px;
+  }
+
+  .heading {
+    margin-bottom: 20px;
+  }
+
+  .subtitle {
+    min-height: 80px;
+  }
+}
